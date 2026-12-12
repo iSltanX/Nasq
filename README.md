@@ -258,7 +258,7 @@ brew install --cask isltanx/tap/nasq
 
 الموقع: [bysltan.com](https://www.bysltan.com)
 
-للتواصل: [S@BySltan.com](mailto:S@BySltan.com)
+للتواصل: [iSultanBy@gmail.com](mailto:iSultanBy@gmail.com)
 
 من الصانع نفسه<br>
 تطبيقات macOS: [بدّل](https://github.com/iSltanX/Baddel) · [رفّ](https://github.com/iSltanX/Raff) · [Luma](https://github.com/iSltanX/Luma) · [نفّذ](https://github.com/iSltanX/naffith)<br>
