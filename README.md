@@ -69,6 +69,18 @@
 
 ## التثبيت
 
+### Homebrew
+
+<div dir="ltr">
+
+```sh
+brew install --cask isltanx/tap/nasq
+```
+
+</div>
+
+### التثبيت اليدوي
+
 1. نزّل ملف <span dir="ltr">`Nasaq_…_aarch64.dmg`</span> من [صفحة الإصدارات](https://github.com/iSltanX/Nasq/releases/latest).
 2. افتحه واسحب **Nasaq** إلى مجلد **التطبيقات**.
 3. عند أول تشغيل اختر مزوّدك وأدخل مفتاحه، أو اختر Ollama على جهازك بلا مفتاح. ويمكنك تغييره لاحقًا من **الإعدادات ← عام**.
